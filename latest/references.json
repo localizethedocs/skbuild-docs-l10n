@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-07-24 15:36:44 -0400",
-      "hash" : "0cbfb0eeea06a697c3e40d8c561c5639ae0aa22f",
-      "title" : "ci: fetch full history for readthedocs builds (#1223)"
+      "date" : "2026-12-02 17:04:08 -0500",
+      "hash" : "fff7c9177bfcac1e520e60baa5a6af5dc27b8590",
+      "title" : "feat!: drop Python 3.10 support (#1244)"
     }
   },
   "type" : "branch",
