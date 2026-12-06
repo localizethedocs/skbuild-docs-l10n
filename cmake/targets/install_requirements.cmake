@@ -293,7 +293,8 @@ execute_process(
     COMMAND ${CMAKE_COMMAND} -E env
             ${ENV_VARS_OF_SYSTEM}
             ${Python_EXECUTABLE} -m pip install
-            .[docs]
+            .
+            --group docs
             --progress-bar=off
             --verbose
     WORKING_DIRECTORY ${PROJ_OUT_REPO_DIR}
