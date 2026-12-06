@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: scikit-build stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-29 08:44+0000\n"
+"POT-Creation-Date: 2026-12-06 08:52+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,31 +17,31 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../../../index.rst:9
+#: ../../../index.md:8
 msgid "User guide"
 msgstr ""
 
-#: ../../../index.rst:22
+#: ../../../index.md:22
 msgid "For maintainers"
 msgstr ""
 
-#: ../../../index.rst:2
+#: ../../../index.md:1
 msgid "Welcome to scikit-build"
 msgstr ""
 
-#: ../../../../README.md:3
+#: ../../../../README.md:10
 msgid ""
 "**scikit-build** is a Python build system for CPython C/C++/Fortran/Cython "
 "extensions using CMake."
 msgstr ""
 
-#: ../../../../README.md:5
+#: ../../../../README.md:12
 msgid ""
 "The scikit-build package is fundamentally just glue between the `setuptools` "
 "Python module and [CMake](https://cmake.org)."
 msgstr ""
 
-#: ../../../../README.md:7
+#: ../../../../README.md:14
 msgid ""
 "The next generation of scikit-build, [scikit-build-core](https://scikit-"
 "build-core.readthedocs.io), provides a simple, reliable build backend for "
@@ -53,7 +53,7 @@ msgid ""
 "compatibility `setup()` wrapper."
 msgstr ""
 
-#: ../../../../README.md:9
+#: ../../../../README.md:16
 msgid ""
 "To get started, see [this example](https://scikit-build.readthedocs.io/en/"
 "latest/usage.html#example-of-setup-py-cmakelists-txt-and-pyproject-toml). "
@@ -61,11 +61,11 @@ msgid ""
 "scikit-build/scikit-build-sample-projects)."
 msgstr ""
 
-#: ../../../../README.md:11
+#: ../../../../README.md:18
 msgid "Quick upgrade instructions for 1.0"
 msgstr ""
 
-#: ../../../../README.md:13
+#: ../../../../README.md:20
 msgid ""
 "Code should build (using standards-based tools, like `pip`/`uv`/`build`/"
 "`cibuildwheel`) as long as you are not using our internals. `setup.py` "
@@ -74,53 +74,53 @@ msgid ""
 "by scikit-build-core."
 msgstr ""
 
-#: ../../../../README.md:15
+#: ../../../../README.md:22
 msgid ""
 "If you keep `from skbuild import setup` in `setup.py`, require scikit-build "
 "and use scikit-build-core's setuptools backend for auto-cmake/ninja and "
 "config-settings support:"
 msgstr ""
 
-#: ../../../../README.md:17
+#: ../../../../README.md:24
 msgid ""
 "[build-system]\n"
 "requires = [\"scikit-build>=1\"]\n"
 "build-backend = \"scikit_build_core.setuptools.build_meta\"\n"
 msgstr ""
 
-#: ../../../../README.md:23
+#: ../../../../README.md:30
 msgid "If you want to use scikit-build-core directly but keep setuptools:"
 msgstr ""
 
-#: ../../../../README.md:25
+#: ../../../../README.md:32
 msgid ""
 "[build-system]\n"
 "requires = [\"scikit-build-core[setuptools]>=1\"]\n"
 "build-backend = \"scikit_build_core.setuptools.build_meta\"\n"
 msgstr ""
 
-#: ../../../../README.md:31
+#: ../../../../README.md:38
 msgid "And either use setup with at least a `cmake_source_dir` argument:"
 msgstr ""
 
-#: ../../../../README.md:33
+#: ../../../../README.md:40
 msgid ""
 "from setuptools import setup\n"
 "\n"
 "setup(cmake_source_dir=\".\")\n"
 msgstr ""
 
-#: ../../../../README.md:39
+#: ../../../../README.md:46
 msgid "or the following in your pyproject.toml:"
 msgstr ""
 
-#: ../../../../README.md:41
+#: ../../../../README.md:48
 msgid ""
 "[tool.scikit-build]\n"
 "cmake.source-dir = \".\"\n"
 msgstr ""
 
-#: ../../../../README.md:46
+#: ../../../../README.md:53
 msgid ""
 "Either one of those will cause scikit-build-core's setuptools plugin to "
 "activate. The defaults for the native plugin are different from the "
@@ -129,18 +129,18 @@ msgid ""
 "adapted without the wrapper."
 msgstr ""
 
-#: ../../../../README.md:48
+#: ../../../../README.md:55
 msgid "And if you want to use the native, non-setuptools backend:"
 msgstr ""
 
-#: ../../../../README.md:50
+#: ../../../../README.md:57
 msgid ""
 "[build-system]\n"
 "requires = [\"scikit-build-core>=1\"]\n"
 "build-backend = \"scikit_build_core.build\"\n"
 msgstr ""
 
-#: ../../../../README.md:56
+#: ../../../../README.md:63
 msgid ""
 "You'll need to use a `project` table and `tool.scikit-build`; `setup.py`, "
 "`MANIFEST.in`, and `setup.cfg` have no effect without setuptools. The native "
@@ -148,33 +148,33 @@ msgid ""
 "hatchling plugin, e.g. to combine with other plugins."
 msgstr ""
 
-#: ../../../index.rst:29
+#: ../../../index.md:29
 msgid "Indices and tables"
 msgstr ""
 
-#: ../../../index.rst:31
-msgid ":ref:`genindex`"
+#: ../../../index.md:31
+msgid "{ref}`genindex`"
 msgstr ""
 
-#: ../../../index.rst:32
-msgid ":ref:`modindex`"
+#: ../../../index.md:32
+msgid "{ref}`modindex`"
 msgstr ""
 
-#: ../../../index.rst:33
-msgid ":ref:`search`"
+#: ../../../index.md:33
+msgid "{ref}`search`"
 msgstr ""
 
-#: ../../../../README.md:3
+#: ../../../../README.md:76
 msgid "Publications"
 msgstr ""
 
-#: ../../../../README.md:5
+#: ../../../../README.md:78
 msgid ""
 "Please use the first citation when referencing scikit-build in scientific "
 "publications."
 msgstr ""
 
-#: ../../../../README.md:7
+#: ../../../../README.md:80
 msgid ""
 "Jean-Christophe Fillion-Robin, Matt McCormick, Omar Padron, Max Smolens, "
 "Michael Grauer, & Michael Sarahan. (2018, July 13). jcfr/scipy_2018_scikit-"
@@ -183,7 +183,7 @@ msgid ""
 "zenodo.2565368>"
 msgstr ""
 
-#: ../../../../README.md:8
+#: ../../../../README.md:81
 msgid ""
 "Schreiner, Henry, Rickerby, Joe, Grosse-Kunstleve, Ralf, Jakob, Wenzel, "
 "Darbois, Matthieu, Gokaslan, Aaron, Fillion-Robin, Jean-Christophe, & "
@@ -192,11 +192,11 @@ msgid ""
 "majora-212e5952-033>"
 msgstr ""
 
-#: ../../../../README.md:10
+#: ../../../../README.md:83
 msgid "History"
 msgstr ""
 
-#: ../../../../README.md:12
+#: ../../../../README.md:85
 msgid ""
 "PyCMake was created at SciPy 2014 in response to general difficulties "
 "building C++ and Fortran based Python extensions across platforms. It was "
@@ -204,46 +204,46 @@ msgid ""
 "and became the backend for this package in 2026."
 msgstr ""
 
-#: ../../../../README.md:14
+#: ../../../../README.md:87
 msgid "New backend"
 msgstr ""
 
-#: ../../../../README.md:16
+#: ../../../../README.md:89
 msgid ""
 "All deprecated setuptools/distutils features are removed in scikit-build "
 "1.0, like the `test` command, `easy_install`, etc. Use standards-based "
 "development instead, like `uv`, `pip`, `build`, etc."
 msgstr ""
 
-#: ../../../../README.md:17
+#: ../../../../README.md:90
 msgid "Older versions of CMake (\\<3.15) are no longer supported."
 msgstr ""
 
-#: ../../../../README.md:19
+#: ../../../../README.md:92
 msgid "Miscellaneous"
 msgstr ""
 
-#: ../../../../README.md:21
+#: ../../../../README.md:94
 msgid "Free software: MIT license"
 msgstr ""
 
-#: ../../../../README.md:22
+#: ../../../../README.md:95
 msgid "Documentation: <http://scikit-build.readthedocs.org>"
 msgstr ""
 
-#: ../../../../README.md:23
+#: ../../../../README.md:96
 msgid "Source code: <https://github.com/scikit-build/scikit-build>"
 msgstr ""
 
-#: ../../../../README.md:24
+#: ../../../../README.md:97
 msgid "Discussions: <https://github.com/orgs/scikit-build/discussions>"
 msgstr ""
 
-#: ../../../../README.md:25
+#: ../../../../README.md:98
 msgid "Scikit-build-core: <https://github.com/scikit-build/scikit-build-core>"
 msgstr ""
 
-#: ../../../../README.md:27
+#: ../../../../README.md:100
 msgid ""
 "Support for this work was provided by NSF grant [OAC-2209877](https://"
 "www.nsf.gov/awardsearch/showAward?AWD_ID=2209877)."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: scikit-build stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-29 08:44+0000\n"
+"POT-Creation-Date: 2026-12-06 08:52+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -226,7 +226,7 @@ msgstr ""
 
 #: ../../../../CONTRIBUTING.rst:112
 msgid ""
-"The pull request should work for Python 3.10+ and PyPy.  Make sure that the "
+"The pull request should work for Python 3.11+ and PyPy.  Make sure that the "
 "tests pass for all supported Python versions in CI on your PR."
 msgstr ""
 
