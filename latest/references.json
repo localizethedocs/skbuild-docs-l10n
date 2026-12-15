@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-02 17:04:08 -0500",
-      "hash" : "fff7c9177bfcac1e520e60baa5a6af5dc27b8590",
-      "title" : "feat!: drop Python 3.10 support (#1244)"
+      "date" : "2026-12-14 17:59:22 -0500",
+      "hash" : "df8eb55e6f8ed1c6947ba9ff8aa89fb3c9726d34",
+      "title" : "fix: only expose CMake modules to skbuild.setup() builds (#1246)"
     }
   },
   "type" : "branch",
