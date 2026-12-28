@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-02 17:04:08 -0500",
-      "hash" : "fff7c9177bfcac1e520e60baa5a6af5dc27b8590",
-      "title" : "feat!: drop Python 3.10 support (#1244)"
+      "date" : "2026-12-15 10:01:35 -0500",
+      "hash" : "745e0180319eaef49721ac6dd570fe8b04dccb37",
+      "title" : "docs: add Next Release section to changelog [ci skip]"
     }
   },
   "type" : "branch",
